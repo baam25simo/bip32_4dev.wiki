@@ -1,4 +1,4 @@
-### [Standard conversion functions](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#conventions)
+## [Standard conversion functions](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#conventions)
 #### [point(p)](https://github.com/baam25simo/bip32_4dev/blob/1282453de858d7567e7db2882e50e8da2b6a5ed4/bip32/bip32.py#L106)
 [Cryptography lib](https://cryptography.io/en/latest/) is used for this implementation, specifically for point multiplication, in order to obtain the public key point from a seed. The used method is [`derive_private_key`](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.derive_private_key) with the following parameters:
 - `private_value` - from mnemonic seed generation ([BIP-0039](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)) 
@@ -38,7 +38,7 @@ A derivation path such as `m/3H/2/5` can be decoded with a [function](https://gi
 
 The function return a list with the leaf indexes.
 
-### Child key derivation function (CKD)
+## Child key derivation function (CKD)
 Given a parent extended key and an index i, it is possible to compute the corresponding child extended key. The algorithm to do so depends on whether the child is a hardened key or not (or, equivalently, whether i ≥ 2<sup>31</sup>), and whether we're talking about private or public keys.
 
 ### [CKD_priv(k_parent, c_parent, i)](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#private-parent-key--private-child-key)
