@@ -1,5 +1,3 @@
-## Elliptic curve math recall
-
 Elliptic curve used in Bitcoin, namely elliptic curve cryptography using the field and curve parameters defined by secp256k1.
 
 ### Point addition
