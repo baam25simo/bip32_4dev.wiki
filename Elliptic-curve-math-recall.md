@@ -9,7 +9,7 @@ calculus to determine the slope of the tangent line. These techniques curiously 
 In some cases (i.e., if P1 and P2 have the same x values but different y values), the line between P1 and P2 will be exactly vertical, in which case P3 = "point at infinity." If P1 is the "point at infinity," then P1 + P2 = P2. Similarly, if P2 is the point at infinity, then P1 + P2 = P1. This shows how the point at infinity plays the role of zero.
 It turns out that + is associative, which means that (A + B) + C = A + (B + C). That means we can  rite A + B + C without parentheses and without ambiguity.
 
-Elliptic curve used in Bitcoin protocollo is SECP256K1, which is defined as
+Elliptic curve used in Bitcoin protocol is SECP256K1, which is defined as
 
 y<sup>2</sup> = x<sup>3</sup> + 7 (mod p)
 
