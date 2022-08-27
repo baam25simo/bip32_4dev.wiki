@@ -1,4 +1,4 @@
-Elliptic curve used in Bitcoin, namely elliptic curve cryptography,uses the field and curve parameters defined by secp256k1.
+Elliptic curve used in Bitcoin, namely elliptic curve cryptography, uses the field and curve parameters defined by secp256k1.
 
 ### Point addition
 In elliptic curve math, there is a point called the "point at infinity", which roughly corresponds to the role of zero in addition. On computers, it’s sometimes represented by x = y = 0 (which doesn’t satisfy the elliptic curve equation, but it’s an easy separate case that can be checked).
