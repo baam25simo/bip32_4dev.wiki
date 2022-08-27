@@ -38,7 +38,7 @@ A derivation path such as `m/3H/2/5` can be decoded with a [function](https://gi
 
 The function return a list with the leaf indexes.
 
-## Child key derivation function (CKD)
+### Child key derivation function (CKD)
 Given a parent extended key and an index i, it is possible to compute the corresponding child extended key. The algorithm to do so depends on whether the child is a hardened key or not (or, equivalently, whether i ≥ 2<sup>31</sup>), and whether we're talking about private or public keys.
 
 ### [CKD_priv(k_parent, c_parent, i)](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#private-parent-key--private-child-key)
