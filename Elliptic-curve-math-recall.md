@@ -47,7 +47,7 @@ a<sup>(p-1)/2</sup> = 1 (mod p) -> a * a<sup>(p-1)/2</sup> = 1 * a (mod p) -> a<
 and then 
 ((y<sup>2</sup>)<sup>1/2</sup>)<sup>(p+1)/2</sup> = y (mod p) -> (y<sup>2</sup>)<sup>(p+1)/4</sup> = y (mod p) -> y = (y<sup>2</sup>)<sup>(p+1)/4</sup> (mod p)
 
-A possible implementation could be [this](https://github.com/bitcoin/bips/blob/52f68fecd8ec9604672e26392468e7e7edf25a5e/bip-0340/reference.py#L40).
+A possible implementation could be [this](https://github.com/bitcoin/bips/blob/52f68fecd8ec9604672e26392468e7e7edf25a5e/bip-0340/reference.py#L71).
 
 ### Point multiplication 
 In elliptic curve arithmetic multiplicating a point n-times means adding the same point to itself n-times.
