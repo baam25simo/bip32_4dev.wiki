@@ -33,7 +33,7 @@ So if P1 != P2 then
 
 else 
 
-<img src="https://latex.codecogs.com/svg.image?m&space;=&space;3x^{2}&space;[2x^{p-2}&space;(mod&space;p)]&space;(mod&space;p)"/>
+<img src="https://latex.codecogs.com/svg.image?m&space;=&space;3x^{2}&space;[(2y)^{p-2}&space;(mod&space;p)]&space;(mod&space;p)"/>
 
 ##### [Get y knowing x](https://github.com/baam25simo/bip32_4dev/blob/1282453de858d7567e7db2882e50e8da2b6a5ed4/bip32/bip32.py#L114)
 
